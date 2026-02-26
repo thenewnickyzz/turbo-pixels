@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:ui.aceternity.com)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack 2>&1)",
+      "Bash(mkdir -p _temp && cd _temp && npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack 2>&1)",
+      "Bash(mkdir -p tmpnext && cd tmpnext && npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack 2>&1)",
+      "Bash(npm install clsx tailwind-merge 2>&1)",
+      "Bash(npm run build 2>&1)",
+      "Bash(npm run dev 2>&1)",
+      "Bash(git init && git add -A && git status)"
+    ]
+  }
+}
